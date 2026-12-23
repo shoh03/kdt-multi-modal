@@ -16,7 +16,7 @@ def on_mouse(event, x, y, flags, param):
             print("\nsrcQuad =", pts)
 
 # img = cv2.imread("./images/card_m.jpg")
-img = cv2.imread("./images/utang.jpg")
+img = cv2.imread("./images/face.jpg")
 canvas = img.copy()
 
 cv2.imshow("pick", canvas)

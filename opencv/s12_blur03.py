@@ -2,13 +2,13 @@ import cv2
 import numpy as np
 import matplotlib.pyplot as plt
 
-img = cv2.imread("./images/utang.jpg")
+img = cv2.imread("./images/face.jpg")
 
 if img is None:
     raise FileNotFoundError("이미지를 찾을 수 없습니다.")
 
 # 블러를 처리할 영역
-srcQuad = np.array([[66, 53], [66, 91], [110, 91], [113, 51]], np.int32)
+srcQuad = np.array([[167, 221], [200, 442], [375, 447], [407, 211]], np.int32)
 
 # 전체 이미지에 가우시안 블러
 blurred = cv2.GaussianBlur(img, (31, 31), 15)
